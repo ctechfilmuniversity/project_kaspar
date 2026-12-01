@@ -13,6 +13,7 @@ Malte:
 - GUI: Distortion Sliders
 - Animation: "Loop" without hard cuts!
 - Cloning Process!
+- KIMODO ZU DOCKER!!
 
 ![Architecture as of 26/10/22](./261022_architecture.jpg)
 
