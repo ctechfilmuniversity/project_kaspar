@@ -1,5 +1,19 @@
 # Kai Development Milestones
 
+## To-Dos of 26/12/01
+
+Philip:
+- Audiostream to Malte UE Client
+- Expose VLLM Params during Runtime for change
+- Send Kimodo animation prompts with answer as well
+- VAD
+
+Malte:
+- How Audiostream in Audio2Face UE (over Websockets currently)
+- GUI: Distortion Sliders
+- Animation: "Loop" without hard cuts!
+- Cloning Process!
+
 ![Architecture as of 26/10/22](./261022_architecture.jpg)
 
 ## January Seminar and Event
