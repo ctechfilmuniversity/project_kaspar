@@ -3,17 +3,18 @@
 ## To-Dos of 26/12/01
 
 Philip:
-- Audiostream to Malte UE Client
-- Expose VLLM Params during Runtime for change
-- Send Kimodo animation prompts with answer as well
-- VAD
+- [ ] Audiostream to Malte UE Client
+- [ ] Expose VLLM Params during Runtime for change
+- [ ] Send Kimodo animation prompts with answer as well
+- [ ] VAD
+- [ ] KIMODO ZU DOCKER!!
 
 Malte:
-- How Audiostream in Audio2Face UE (over Websockets currently)
-- GUI: Distortion Sliders
-- Animation: "Loop" without hard cuts!
-- Cloning Process!
-- KIMODO ZU DOCKER!!
+- [ ] How Audiostream in Audio2Face UE (over Websockets currently)
+- [ ] GUI: Distortion Sliders
+- [ ] Animation: "Loop" without hard cuts!
+- [ ] Cloning Process!
+- [ ] KIMODO ZU DOCKER!!
 
 ![Architecture as of 26/10/22](./261022_architecture.jpg)
 
@@ -56,8 +57,8 @@ Some open questions are to be answered with the seminar people potentially.
 ### 2026-10-01
 
 LLM Backend API endpoint running (Philip)
-- [ ] vLLM hosting LLM backbone
-- [ ] custom optimized docker image for reproducibility (open source)
+- [x] vLLM hosting LLM backbone
+- [x] custom optimized docker image for reproducibility (open source)
 
 Mirrored and procedurally generated animations in Unreal Engine (Malte)
 - [x] Drive Manny skeleton via LiveLink
@@ -68,9 +69,9 @@ Mirrored and procedurally generated animations in Unreal Engine (Malte)
 ### 2026-10-15
 
 ASR (STT) + TSS endpoints running (Philip)
-- [ ] ASR architecture set (in-LLM vs separate module)
-- [ ] ASR endpoint running
-- [ ] TTS endpoint running
+- [x] ASR architecture set (in-LLM vs separate module)
+- [x] ASR endpoint running
+- [x] TTS endpoint running
 
 Unified GUI for sending and recieving data to external machine used to generate motion capture data via Kimodo (Malte)
 - [x] Establish remote connection and stream data via tailscale
